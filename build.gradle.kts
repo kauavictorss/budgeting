@@ -21,6 +21,9 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter")
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+
+	implementation(platform("org.springframework.ai:spring-ai-bom:2.0.0"))
+	implementation("org.springframework.ai:spring-ai-openai")
 }
 
 tasks.withType<Test> {
