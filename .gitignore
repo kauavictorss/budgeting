@@ -1,15 +1,21 @@
+# Project files
+HELP.md
+
 # Gradle / build outputs
 .gradle/
 build/
 bin/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-# Java
+# Java runtime and compiled files
 *.class
 *.log
 hs_err_pid*
 replay_pid*
 
-# IDEs
+# IDE and editor files
 .idea/
 .vscode/
 *.iml
