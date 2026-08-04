@@ -2,6 +2,7 @@ plugins {
 	java
 	id("org.springframework.boot") version "4.0.7"
 	id("io.spring.dependency-management") version "1.1.7"
+	id("io.freefair.lombok") version "9.5.0"
 }
 
 group = "dio"
@@ -24,6 +25,8 @@ dependencies {
 
 	implementation(platform("org.springframework.ai:spring-ai-bom:2.0.0"))
 	implementation("org.springframework.ai:spring-ai-openai")
+
+	implementation("org.springframework.boot:spring-boot-starter-webmvc")
 }
 
 tasks.withType<Test> {
